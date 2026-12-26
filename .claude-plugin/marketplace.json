@@ -1,0 +1,16 @@
+{
+  "name": "athenous-google-ads",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "Google Ads account review, search terms cleanup, Performance Max review, bidding and budget check, and search ad copy."
+  },
+  "plugins": [
+    {
+      "name": "athenous-google-ads",
+      "source": "./",
+      "description": "Google Ads account review, search terms cleanup, Performance Max review, bidding and budget check, and search ad copy. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Google."
+    }
+  ]
+}

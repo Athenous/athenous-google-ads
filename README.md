@@ -1,0 +1,59 @@
+# Athenous for Google Ads
+
+Google Ads account review, search terms cleanup, Performance Max review, bidding and budget check, and search ad copy. Paste an export and get a short answer first, then the numbers behind it. No account is needed.
+
+Athenous is independent of Google. Google does not make, sponsor or endorse this plugin.
+
+## What you can ask
+
+- "Audit this Google Ads export. A lead may cost up to 60 euros."
+- "Which search terms should I exclude?"
+- "Is Performance Max taking my brand traffic?"
+- "Should I raise this budget or change the target first?"
+- "Write responsive search ads for this page."
+
+## Skills
+
+| Skill | What you get |
+| --- | --- |
+| `google-ads-account-review` | Problems ranked by the money they touch, and three next steps |
+| `google-ads-search-terms` | Terms to exclude, to keep and to add, with the match type for each |
+| `google-ads-performance-max` | What Performance Max really adds, and what to change |
+| `google-ads-bidding-budget` | Whether to change the target, the budget or neither |
+| `google-ads-ad-copy` | Headlines and descriptions inside the character limits |
+
+## What you need
+
+Google Ads reports (CSV or pasted tables). Each skill lists the columns it uses. Remove names, emails and phone numbers of people before you paste a file.
+
+The skills read and write text. They do not change your ads, bids or budgets.
+
+## Install
+
+In Claude, open Plugins and search for "Athenous". In Claude Code:
+
+```
+/plugin marketplace add Athenous/athenous-google-ads
+/plugin install athenous-google-ads@athenous-google-ads
+```
+
+## Connect Athenous (optional)
+
+The plugin includes the hosted Athenous connector at `https://mcp.athenous.io/mcp`. It stays off until you sign in and choose one workspace. There is no API key to paste.
+
+- **Reads:** with it, a skill can read the campaigns and results already synced to your workspace instead of an export. This needs an API, Pro, Agency or Enterprise plan.
+- **Does not read:** search terms, Quality Score, impression share, asset ratings, Performance Max channel data. For these you still need an export.
+- **Other tools:** all Athenous plugins share one connector, so it has more tools than this plugin uses. After you approve a preview, some can save drafts, notes and research. On API, Agency and Enterprise plans, one can publish a Meta campaign, which can start ad spend, only after a person approves that exact campaign in Athenous. No skill in this plugin uses these tools.
+
+Without a connection, the plugin sends nothing to Athenous. It has no scripts and no tracking.
+
+## Links
+
+- [Athenous](https://athenous.io/skills/?utm_source=github&utm_medium=repository&utm_campaign=athenous-google-ads)
+- [Connector documentation](https://developers.athenous.io/mcp)
+- [Privacy policy](https://athenous.io/privacy-policy/)
+- [Support](https://athenous.io/contact/)
+
+## License
+
+The text of this plugin is licensed under [CC BY 4.0](LICENSE). You may use and adapt it, also for paid work, if you credit Athenous. The license does not cover the Athenous name and icon. Google Ads and other names belong to their owners.
