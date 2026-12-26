@@ -17,7 +17,7 @@ Athenous is independent of Google. Google does not make, sponsor or endorse this
 | Skill | What you get |
 | --- | --- |
 | `google-ads-account-review` | Problems ranked by the money they touch, and three next steps |
-| `google-ads-search-terms` | Terms to exclude, to keep and to add, with the match type for each |
+| `google-ads-search-terms` | Terms to exclude, watch, keep and add, with the match type for each |
 | `google-ads-performance-max` | What Performance Max really adds, and what to change |
 | `google-ads-bidding-budget` | Whether to change the target, the budget or neither |
 | `google-ads-ad-copy` | Headlines and descriptions inside the character limits |

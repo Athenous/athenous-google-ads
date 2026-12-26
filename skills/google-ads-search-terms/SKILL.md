@@ -1,11 +1,11 @@
 ---
 name: google-ads-search-terms
-description: "Sorts a Google Ads search terms report into exclude, keep and add, with match types. Use when the user shares search terms or asks for negative keywords. Not for organic keywords."
+description: "Sorts a Google Ads search terms report into exclude, watch, keep and add, with match types. Use when the user shares search terms or asks for negative keywords. Not for organic keywords."
 ---
 
 # Google Ads search terms cleanup
 
-**Result:** terms to exclude, to keep and to add, with the match type for each.
+**Result:** terms to exclude, watch, keep and add, with the match type for each.
 
 ## What you need
 
@@ -15,12 +15,13 @@ description: "Sorts a Google Ads search terms report into exclude, keep and add,
 
 ## Steps
 
-1. Sort by cost. Work from the top until about 80 percent of the cost is covered.
+1. Sort by cost. Judge one by one the terms that make about 80 percent of the cost. Then scan the rest only for words that are clearly wrong, such as jobs or a product you do not sell.
 2. Give each term an intent: buying, comparing, learning, looking for support, looking for a job, competitor, or unrelated.
-3. Mark as exclude only terms that cannot become customers, or that spent more than twice the accepted cost per conversion with no conversion.
-4. Look for repeated words across weak terms. One phrase negative can replace many exact ones.
-5. Check each proposed negative against the terms that converted. Drop it if it would block one.
-6. Mark converting terms that are not yet keywords as add, with the ad group they belong to.
+3. Exclude terms that cannot become customers, whatever they cost.
+4. Do not exclude a term with a buying intent only because it has no conversion yet. If it spent more than twice the accepted cost, mark it as watch: check the ad and page for that need, lower the bid, or give it its own ad group.
+5. Look for repeated words across weak terms. One phrase negative can replace many exact ones.
+6. Check each proposed negative against the terms that converted. Drop it if it would block one.
+7. Mark converting terms that are not yet keywords as add, with the ad group they belong to.
 
 ## Watch out
 
