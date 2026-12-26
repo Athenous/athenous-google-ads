@@ -2,12 +2,12 @@
   "name": "athenous-google-ads",
   "displayName": "Athenous for Google Ads",
   "version": "1.0.0",
-  "description": "Google Ads account review, search terms cleanup, Performance Max review, bidding and budget check, and search ad copy. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Google.",
+  "description": "Google Ads account review, search terms cleanup, Performance Max review, bidding and budget check, and search ad copy. Works on the exports you paste, with no account. Can connect to Athenous to read campaigns published from there. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by Google.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
   },
-  "homepage": "https://athenous.io/skills/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-google-ads",
+  "homepage": "https://athenous.io/integrations/mcp/claude/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-google-ads",
   "documentationUrl": "https://github.com/Athenous/athenous-google-ads#readme",
   "supportUrl": "https://athenous.io/contact/",
   "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
