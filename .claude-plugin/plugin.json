@@ -1,8 +1,8 @@
 {
   "name": "athenous-google-ads",
   "displayName": "Athenous for Google Ads",
-  "version": "1.0.0",
-  "description": "Google Ads account review, search terms cleanup, Performance Max review, bidding and budget check, and search ad copy. Works on the exports you paste, with no account. Can connect to Athenous to read campaigns published from there. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by Google.",
+  "version": "1.1.0",
+  "description": "Google Ads account review, search terms cleanup, Performance Max review, bidding and budget check, and search ad copy. Works on the exports you paste, with no account. Can connect to Athenous to read campaigns published from there, on some plans. Its connector can also save drafts and research you approve, and publish a Meta campaign after a person approves it in Athenous. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by Google.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
